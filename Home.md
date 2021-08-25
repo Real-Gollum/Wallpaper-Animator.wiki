@@ -32,3 +32,11 @@ You can browse your Project folder, enable autostart for this program and start/
 
 ## Displays ##
 Here you can assign a Wallpaper to a screen. It should look something like this:
+![(Number of displays depends on your setup)](https://user-images.githubusercontent.com/60315338/130855439-aaeb223d-b974-4973-8bfb-e894e5e30603.png)
+1. Click on the screen you want to assign a wallpaper to
+2. Use the select button and select your project
+3. Check if the screen is enabled
+4. Start the Wallpaper Animator or use the Update Button
+
+## Systray ##
+You probably dont know what this is, so...
