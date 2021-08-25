@@ -40,3 +40,6 @@ Here you can assign a Wallpaper to a screen. It should look something like this:
 
 ## Systray ##
 You probably dont know what this is, so...
+![Lul](https://user-images.githubusercontent.com/60315338/130856266-8ee400ef-042e-4a83-86d8-7212ecfbf5d3.png)
+Yeah... It's the tiny arrow and the area around it. When you click on it, a small menu should pop up, containing a bunch of small icons.
+Click on this 
