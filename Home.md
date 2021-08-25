@@ -42,4 +42,7 @@ Here you can assign a Wallpaper to a screen. It should look something like this:
 You probably dont know what this is, so...
 ![Lul](https://user-images.githubusercontent.com/60315338/130856266-8ee400ef-042e-4a83-86d8-7212ecfbf5d3.png)
 Yeah... It's the tiny arrow and the area around it. When you click on it, a small menu should pop up, containing a bunch of small icons.
-Click on this 
+Click on this ![](https://user-images.githubusercontent.com/60315338/130856595-b98ad709-c9d4-4f83-b8f3-35a2bc2a109e.png) one to open the interface, and right click it for some more advanced options
+
+## Usefull Information ##
+Once you stop an animated Wallpaper, it will stay  over your desktop until you either change/update your wallpaper using windows, or reboot your system.
