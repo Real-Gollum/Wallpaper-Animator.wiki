@@ -21,6 +21,8 @@ This entire page is basically just a small guide on how to properly use this pro
 3. Start the "Wallpaper Animator.exe", it will automatically detect your new project
 4. If you click on the project, you should get a more detailed view. There should be something like a "File: \Projects\...". If the file shown there isn't your wallpaper file, you can change it with the select button. (Don't forget to save it!)
 
+**Note: ** You can use sub-folders to make the projects folder more organized.
+
 ## Using Wallpaper Engine Projects ##
 You can also just take a project from the [Wallpaper Engine workshop](https://steamcommunity.com/app/431960/workshop/).
 1. Select a project
@@ -50,3 +52,5 @@ Click on this ![](https://user-images.githubusercontent.com/60315338/130856595-b
 
 ## Usefull Information ##
 Once you stop an animated Wallpaper, it will stay  over your desktop until you either change/update your wallpaper using windows, or reboot your system.
+
+The images wont load instantly, it will take a few moments, but you can use the program anyways.
