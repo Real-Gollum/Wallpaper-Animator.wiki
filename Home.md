@@ -25,11 +25,16 @@ This entire page is basically just a small guide on how to properly use this pro
 
 ## Using Wallpaper Engine Projects ##
 You can also just take a project from the [Wallpaper Engine workshop](https://steamcommunity.com/app/431960/workshop/).
-1. Select a project
+1. Select a project: Supported types are: Video (fully supported), Web (Can only redirect Mouse inputs) and Scene (experimental). You can filter these on the website
 2. Download it (Use something like [this](https://steamworkshopdownloader.io/))
 3. If the file is zipped, unzip it
 4. Move the folder containing the downloaded files into the projects folder.
 5. Start the "Wallpaper Animator.exe"
+
+### Note: ###
+The type Video is fully supported, but the type Web is only mostly supported. This just means you have a higher chance to run into bugs and only have limited input.
+
+The type Scene works as follows: A Scene always has a .pkg file containing the data. Most of the times there are images inside, which this program tries to extract into seperate files. If there arent any images or the program doesnt know hoe to deal with the image format, nothing will happen. Also, the program won't be able to compile any shaders in a Scene.
 
 ## Settings ##
 You can browse your Project folder, enable autostart for this program and start/stop the animated wallpaper
