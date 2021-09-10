@@ -58,4 +58,6 @@ Click on this ![](https://user-images.githubusercontent.com/60315338/130856595-b
 ## Usefull Information ##
 Once you stop an animated Wallpaper, it will stay  over your desktop until you either change/update your wallpaper using windows, or reboot your system.
 
-The images wont load instantly, it will take a few moments, but you can use the program anyways.
+Preview images load in the background, so they'll take some time to show up.
+
+Please stick to ascii when naming your projetcs / file, otherwise there is a possibility for random crashes (unlikely, but not impossible).
