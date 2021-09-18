@@ -36,6 +36,12 @@ The type Video is fully supported, but the type Web is only mostly supported. Th
 
 The type Scene works as follows: A Scene always has a .pkg file containing the data. Most of the times there are images inside, which this program tries to extract into seperate files. If there arent any images or the program doesnt know hoe to deal with the image format, nothing will happen. Also, the program won't be able to compile any shaders in a Scene.
 
+## Playlists ##
+If you are in the Projects-view, you can click on the three lines in the top right corner. In the newly opened menu you can manage your playlists
+
+#### What is a playlist? ####
+You can either assign a single project to a screen, or a playlist containing multiple projects. With a playlist the program chooses one of the projects according to the selected method.
+
 ## Settings ##
 You can browse your Project folder, enable autostart for this program and start/stop the animated wallpaper
 
