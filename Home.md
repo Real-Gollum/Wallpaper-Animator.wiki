@@ -62,7 +62,7 @@ Yeah... It's the tiny arrow and the area around it. When you click on it, a smal
 Click on this ![](https://user-images.githubusercontent.com/60315338/130856595-b98ad709-c9d4-4f83-b8f3-35a2bc2a109e.png) one to open the interface, or right click it for some more advanced options
 
 ## Usefull Information ##
-Your wallpaper will pause if your CPU or GPU-Video-Decode exceeds 85%, and will start running at less than 80%.
+Your wallpaper will pause if your CPU or GPU-3D/GPU-Video-Decode exceeds 85%, and will start running at less than 80%.
 
 Once you stop an animated Wallpaper, it will stay  over your desktop until you either change/update your wallpaper using windows, or reboot your system.
 
