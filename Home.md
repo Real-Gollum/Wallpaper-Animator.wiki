@@ -56,7 +56,7 @@ Here you can assign a Wallpaper to a screen. It should look something like this:
 ## Systray ##
 A small icon will appear in your systray
 
-![](https://user-images.githubusercontent.com/60315338/130856266-8ee400ef-042e-4a83-86d8-7212ecfbf5d3.png)
+![](https://github.com/Real-Gollum/Wallpaper-Animator/assets/60315338/b614b44c-9dde-43fe-be00-da9ef845ee78)
 
 Click on it to open the interface, or right click it for more options
 
